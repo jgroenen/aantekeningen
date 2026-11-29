@@ -1,9 +1,9 @@
 ---
 tags: ['natural computing', 'inspiratie']
 title: "There be Easter Eggs"
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cellular_Automata_running_Wolfram-rule-30.svg/789px-Cellular_Automata_running_Wolfram-rule-30.svg.png
+image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cellular_Automata_running_Wolfram-rule-30.svg/960px-Cellular_Automata_running_Wolfram-rule-30.svg.png
 caption: Cellulaire Automaat (zie ook <a href="https://en.wikipedia.org/wiki/Cellular_automaton">https://en.wikipedia.org/wiki/Cellular_automaton</a>).
-teaser: 'Tijdens mijn studie informatica was ïk gefascineerd door natuurlijke algoritmes of natural computing. Voorbeelden daarvan zijn cellulaire automaten, neurale netwerken, evolutie en zwerm-intelligentie.'
+teaser: 'Tijdens mijn studie informatica was ïk gefascineerd door natuurlijke algoritmes of natural computing: het modelleren van complexe systemen. Voorbeelden daarvan zijn cellulaire automaten, neurale netwerken, evolutie en zwerm-intelligentie.'
 ---
 <strong>{{ page.teaser }}</strong>
 
